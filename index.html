@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Base Converter Dark Mode</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>🔄 Base Converter</h1>
+    <label>ใส่ตัวเลข:</label>
+    <input type="text" id="number" placeholder="เช่น 255, FF, 1010">
+    
+    <label>ฐานตัวเลขเดิม:</label>
+    <select id="fromBase">
+        <option value="2">ฐาน 2</option>
+        <option value="8">ฐาน 8</option>
+        <option value="10" selected>ฐาน 10</option>
+        <option value="16">ฐาน 16</option>
+    </select>
+    
+    <label>ฐานที่ต้องการแปลง:</label>
+    <select id="toBase">
+        <option value="2">ฐาน 2</option>
+        <option value="8">ฐาน 8</option>
+        <option value="10">ฐาน 10</option>
+        <option value="16" selected>ฐาน 16</option>
+    </select>
+    
+    <button id="convertBtn">แปลงเลข</button>
+    
+    <footer>สร้างโดย <span>บ๋อแบ๋</span></footer>
+</div>
+
+<!-- Modal -->
+<div id="resultModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <p id="resultText"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
